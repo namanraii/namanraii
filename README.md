@@ -14,7 +14,7 @@
 
 - 🎓 2nd-year B.Tech CSE (AI & ML) student at SRM Institute of Science and Technology
 - 🔍 Focused on **deep learning, agentic AI systems, and applied ML**
-- 🏆 Top 20/60 — BNY Spectrum Engineering Bootcamp | WiCyS Hackathon Winner @ SRMIST
+- 🏆  WiCyS Hackathon Winner @ SRMIST
 - 🌱 Open-source contributor — GirlScript Summer of Code, GSoC applicant (C2SI)
 - 💼 Currently preparing for SDE/AI-ML roles at top tech companies
 - ⚡ Fun fact: I build full-stack AI projects end-to-end — from model training to deployment
