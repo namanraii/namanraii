@@ -63,43 +63,6 @@
 
 ---
 
-### 🏅 Certifications
-
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <img src="assets/badges/microsoft-certified-associate.png" height="120" alt="Microsoft Certified: Azure AI Apps and Agents Developer Associate badge"/><br/>
-      <b>Microsoft Certified: Azure AI Apps and Agents Developer Associate</b><br/>
-      <sub>Microsoft</sub><br/>
-      <sub>Earned Aug 17, 2026 · Expires Aug 18, 2027</sub><br/>
-      <sub>Credential ID: <code>CB2DC4EBACE487B7</code></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/badges/oracle-agentic-ai-foundations-associate-2026.png" height="120" alt="Oracle Agentic AI Certified Foundations Associate 2026 badge"/><br/>
-      <b>Agentic AI Certified Foundations Associate</b><br/>
-      <sub>Oracle</sub><br/>
-      <sub>Issued Aug 22, 2026 · Valid until Aug 22, 2028</sub><br/>
-      <sub>Credential ID: <code>103522026AAI26OFA</code></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/badges/oracle-oci-architect-associate-2026.png" height="120" alt="Oracle Cloud Infrastructure Certified Architect Associate 2026 badge"/><br/>
-      <b>Oracle Cloud Infrastructure Certified Architect Associate</b><br/>
-      <sub>Oracle</sub><br/>
-      <sub>Issued Dec 04, 2026 · Valid until Dec 04, 2028</sub><br/>
-      <sub>Credential ID: <code>103522026OCI26CAA</code></sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="assets/badges/oracle-oci-foundations-associate-2026.png" height="120" alt="Oracle Cloud Infrastructure Certified Foundations Associate 2026 badge"/><br/>
-      <b>Oracle Cloud Infrastructure Certified Foundations Associate</b><br/>
-      <sub>Oracle</sub><br/>
-      <sub>Issued Dec 04, 2026 · Valid until Dec 04, 2028</sub><br/>
-      <sub>Credential ID: <code>103522026OCI26FNDCFA</code></sub>
-    </td>
-  </tr>
-</table>
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -112,5 +75,12 @@
 </p>
 
 ---
+
+<p align="center">
+  <img src="assets/badges/microsoft-certified-associate.png" height="40" alt="Microsoft Certified: Azure AI Apps and Agents Developer Associate" title="Microsoft Certified: Azure AI Apps and Agents Developer Associate · Microsoft · Earned Aug 17, 2026 · Expires Aug 18, 2027 · Credential ID: CB2DC4EBACE487B7"/>&nbsp;&nbsp;
+  <img src="assets/badges/oracle-agentic-ai-foundations-associate-2026.png" height="40" alt="Oracle Agentic AI Certified Foundations Associate" title="Agentic AI Certified Foundations Associate · Oracle · Issued Aug 22, 2026 · Valid until Aug 22, 2028 · Credential ID: 103522026AAI26OFA"/>&nbsp;&nbsp;
+  <img src="assets/badges/oracle-oci-architect-associate-2026.png" height="40" alt="Oracle Cloud Infrastructure Certified Architect Associate" title="Oracle Cloud Infrastructure Certified Architect Associate · Oracle · Issued Dec 04, 2026 · Valid until Dec 04, 2028 · Credential ID: 103522026OCI26CAA"/>&nbsp;&nbsp;
+  <img src="assets/badges/oracle-oci-foundations-associate-2026.png" height="40" alt="Oracle Cloud Infrastructure Certified Foundations Associate" title="Oracle Cloud Infrastructure Certified Foundations Associate · Oracle · Issued Dec 04, 2026 · Valid until Dec 04, 2028 · Credential ID: 103522026OCI26FNDCFA"/>
+</p>
 
 <p align="center"><i>📫 Reach out: namanrai23@gmail.com</i></p>
