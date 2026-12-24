@@ -77,10 +77,10 @@
 ---
 
 <p align="center">
-  <img src="assets/badges/microsoft-certified-associate.png" height="40" alt="Microsoft Certified: Azure AI Apps and Agents Developer Associate" title="Microsoft Certified: Azure AI Apps and Agents Developer Associate · Microsoft · Earned Aug 17, 2026 · Expires Aug 18, 2027 · Credential ID: CB2DC4EBACE487B7"/>&nbsp;&nbsp;
-  <img src="assets/badges/oracle-agentic-ai-foundations-associate-2026.png" height="40" alt="Oracle Agentic AI Certified Foundations Associate" title="Agentic AI Certified Foundations Associate · Oracle · Issued Aug 22, 2026 · Valid until Aug 22, 2028 · Credential ID: 103522026AAI26OFA"/>&nbsp;&nbsp;
-  <img src="assets/badges/oracle-oci-architect-associate-2026.png" height="40" alt="Oracle Cloud Infrastructure Certified Architect Associate" title="Oracle Cloud Infrastructure Certified Architect Associate · Oracle · Issued Dec 04, 2026 · Valid until Dec 04, 2028 · Credential ID: 103522026OCI26CAA"/>&nbsp;&nbsp;
-  <img src="assets/badges/oracle-oci-foundations-associate-2026.png" height="40" alt="Oracle Cloud Infrastructure Certified Foundations Associate" title="Oracle Cloud Infrastructure Certified Foundations Associate · Oracle · Issued Dec 04, 2026 · Valid until Dec 04, 2028 · Credential ID: 103522026OCI26FNDCFA"/>
+  <img src="assets/badges/microsoft-certified-associate.png" height="64" alt="Microsoft Certified: Azure AI Apps and Agents Developer Associate" title="Microsoft Certified: Azure AI Apps and Agents Developer Associate · Microsoft · Earned Aug 17, 2026 · Expires Aug 18, 2027 · Credential ID: CB2DC4EBACE487B7"/>&nbsp;&nbsp;
+  <img src="assets/badges/oracle-agentic-ai-foundations-associate-2026.png" height="64" alt="Oracle Agentic AI Certified Foundations Associate" title="Agentic AI Certified Foundations Associate · Oracle · Issued Aug 22, 2026 · Valid until Aug 22, 2028 · Credential ID: 103522026AAI26OFA"/>&nbsp;&nbsp;
+  <img src="assets/badges/oracle-oci-architect-associate-2026.png" height="64" alt="Oracle Cloud Infrastructure Certified Architect Associate" title="Oracle Cloud Infrastructure Certified Architect Associate · Oracle · Issued Dec 04, 2026 · Valid until Dec 04, 2028 · Credential ID: 103522026OCI26CAA"/>&nbsp;&nbsp;
+  <img src="assets/badges/oracle-oci-foundations-associate-2026.png" height="64" alt="Oracle Cloud Infrastructure Certified Foundations Associate" title="Oracle Cloud Infrastructure Certified Foundations Associate · Oracle · Issued Dec 04, 2026 · Valid until Dec 04, 2028 · Credential ID: 103522026OCI26FNDCFA"/>
 </p>
 
 <p align="center"><i>📫 Reach out: namanrai23@gmail.com</i></p>
